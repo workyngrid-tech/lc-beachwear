@@ -140,4 +140,8 @@
 .footer-contact p{font-size:13px;margin:0;color:#d8e8e5}
 .footer-contact a{color:#fff;font-size:14px;font-weight:700;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#8db7b4}
 .footer-contact a:hover,.footer-contact a:focus-visible{color:#c9eee9}
+/* Ocultar o botão Voltar ao início do rodapé */
+.footer-inner > a {
+    display: none;
+}
 @media(max-width:700px){.footer-contact{align-items:center;text-align:center}}
