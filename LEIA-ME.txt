@@ -1,0 +1,29 @@
+LC BEACHWEAR — SITE COMPLETO PARA ABRIR E PUBLICAR
+
+INICIAR NO WINDOWS
+1. Extraia todo o ZIP (não abra apenas o arquivo dentro do ZIP).
+2. Entre na pasta LC-BeachWear.
+3. Abra index.html no navegador para visualizar o site.
+4. Para melhor funcionamento entre páginas, abra a pasta no VS Code, clique com o botão direito em index.html e selecione Open with Live Server.
+   Nenhuma instalação com npm é necessária.
+
+ESTRUTURA
+index.html = página inicial: banner com 3 fotos fixas, ícones “Escolha o seu estilo”, carrosséis horizontais Todos / Lançamentos / Sob encomenda, seção Essência com 3 fotos inteiras.
+colecoes.html = Biquínis, Trijuntos, Saídas e Plus Size, separadas por filtros e carrossel horizontal.
+favoritos.html = favoritos em página própria.
+produtos.js = preços, tamanhos, cores e imagens dos 22 modelos.
+assets/ = todas as fotos necessárias, inclusive as 6 novas fotos do Biquíni Estampado.
+script.js = sacola, favoritos, variantes, checkout, preenchimento de CEP e resumo do pedido.
+
+NOVO PRODUTO
+Biquíni Estampado — R$ 79,90 — tamanho único; 5 estampas fotografadas, mais foto de conjunto.
+Contato/recebimento de pedidos: +55 (11) 92782-5716.
+
+IMPORTANTE SOBRE PAGAMENTO E FRETE
+A consulta de CEP usa a API pública ViaCEP (é necessária conexão com a internet).
+A forma de pagamento é escolhida para informar preferência; não existe cobrança automática no site.
+A confirmação de frete e de disponibilidade ocorre com a loja ao finalizar pelo WhatsApp.
+Este site não possui cálculo integrado de frete dos Correios e não processa cartão ou Pix automaticamente.
+
+PARA PUBLICAR
+Hospede toda a pasta (HTML, CSS, JS e assets) no mesmo endereço, com HTTPS.

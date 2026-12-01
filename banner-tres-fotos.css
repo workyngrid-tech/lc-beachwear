@@ -1,0 +1,120 @@
+/* LC BEACHWEAR — CAPA EM TRÊS FOTOS
+   Reprodução do layout de referência: 3 fotos lado a lado,
+   2 divisórias diagonais, texto central e degradê azul-petróleo.
+   Para trocar fotos/textos, edite a seção .hero-triptych em index.html. */
+
+.hero.hero-triptych {
+  display: block;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  width: 100%;
+  height: clamp(540px, 52vw, 760px);
+  min-height: 0;
+  background: #07565d;
+  color: #fff;
+}
+.hero-triptych .triptych-photos {position:absolute;inset:0;z-index:0;}
+.hero-triptych .triptych-photo {position:absolute;top:0;bottom:0;overflow:hidden;}
+.hero-triptych .triptych-photo--one {
+  left:0;width:35.5%;
+  clip-path:polygon(0 0,100% 0,90.15% 100%,0 100%);
+}
+.hero-triptych .triptych-photo--two {
+  left:31%;width:37%;
+  clip-path:polygon(11.9% 0,100% 0,91.9% 100%,0 100%);
+}
+.hero-triptych .triptych-photo--three {
+  left:64%;width:36%;
+  clip-path:polygon(11.1% 0,100% 0,100% 100%,0 100%);
+}
+.hero-triptych .triptych-photo img {
+  display:block;
+  width:100%;height:100%;
+  max-width:none;
+  object-fit:cover;
+  object-position:50% 25%;
+  transform:scale(1.12);
+  transform-origin:center 20%;
+}
+.hero-triptych .triptych-photo--two img {object-position:49% 24%;}
+.hero-triptych .triptych-photo--three img {object-position:51% 24%;}
+.hero-triptych .triptych-color-overlay {
+  position:absolute;inset:0;z-index:1;pointer-events:none;
+  background:linear-gradient(to bottom,
+    rgba(0,48,55,.02) 0%,
+    rgba(0,48,55,.01) 30%,
+    rgba(1,45,50,.22) 46%,
+    rgba(0,59,64,.64) 65%,
+    rgba(2,70,73,.96) 97%);
+}
+.hero-triptych .triptych-lines {
+  position:absolute;inset:0;width:100%;height:100%;z-index:2;
+  pointer-events:none;
+}
+.hero-triptych .triptych-lines path {fill:none;stroke:rgba(255,255,255,.86);stroke-width:1.65;vector-effect:non-scaling-stroke;}
+.hero-triptych .triptych-palm {position:absolute;z-index:2;bottom:-17px;width:clamp(115px,18vw,290px);height:auto;color:rgba(28,158,147,.66);pointer-events:none;}
+.hero-triptych .triptych-palm--left {left:-46px;transform:rotate(-7deg);}
+.hero-triptych .triptych-palm--right {right:-46px;transform:scaleX(-1) rotate(-7deg);}
+.hero-triptych .triptych-content {
+  position:absolute;z-index:3;left:0;right:0;bottom:clamp(18px,2.4vw,40px);
+  display:flex;flex-direction:column;align-items:center;text-align:center;
+  padding:0 16px;
+  text-shadow:0 2px 18px rgba(0,38,41,.29);
+}
+.hero-triptych .triptych-kicker {
+  color:#fff;margin:0 0 7px;
+  font:500 clamp(9px,.73vw,11px)/1.5 var(--sans,Arial,sans-serif);
+  letter-spacing:.36em;
+}
+.hero.hero-triptych h1 {
+  margin:0 0 13px;
+  font:400 clamp(60px,6.5vw,104px)/.92 var(--serif,Georgia,serif);
+  letter-spacing:-.03em;color:#fff;
+}
+.hero.hero-triptych h1 em {color:#f8f3e4;font-weight:400;font-style:italic;}
+.hero-triptych .triptych-subtitle {
+  margin:0 0 13px;color:#f7f8ee;
+  font:400 clamp(12px,1.08vw,16px)/1.5 var(--serif,Georgia,serif);
+  letter-spacing:.005em;
+}
+.hero-triptych .triptych-button {
+  display:inline-flex;align-items:center;justify-content:center;gap:22px;
+  padding:11px 26px;min-height:40px;
+  border:1.2px solid #eaf8ee;border-radius:999px;
+  background:rgba(3,64,69,.24);color:#fff;
+  font:600 clamp(10px,.74vw,12px)/1.2 var(--sans,Arial,sans-serif);
+  letter-spacing:.16em;text-shadow:none;
+  transition:background .2s,transform .2s;
+}
+.hero-triptych .triptych-button:hover {background:rgba(2,71,76,.9);transform:translateY(-2px);}
+.hero-triptych .triptych-button span {font-size:18px;line-height:1;}
+.hero-triptych .triptych-tagline {
+  display:flex;gap:18px;align-items:center;margin:13px 0 0;
+  color:#f2f6e8;font:400 clamp(10px,1vw,14px)/1.4 var(--serif,Georgia,serif);
+  letter-spacing:.07em;
+}
+.hero-triptych .triptych-tagline span {display:block;width:clamp(28px,5vw,85px);height:1px;background:rgba(245,250,239,.65);}
+
+/* Três fotos visíveis também no celular; título e botão centralizados. */
+@media (max-width: 700px) {
+  .hero.hero-triptych {display:block;height:clamp(490px,132vw,660px);min-height:0;}
+  .hero-triptych .triptych-photo--one {width:36%;}
+  .hero-triptych .triptych-photo--two {left:31%;width:37%;}
+  .hero-triptych .triptych-photo--three {left:64%;width:36%;}
+  .hero-triptych .triptych-photo img {transform:scale(1.06);object-position:center 18%;}
+  .hero-triptych .triptych-palm {width:130px;bottom:-7px;opacity:.8;}
+  .hero-triptych .triptych-palm--left {left:-62px;}
+  .hero-triptych .triptych-palm--right {right:-62px;}
+  .hero-triptych .triptych-content {bottom:21px;padding:0 12px;}
+  .hero-triptych .triptych-kicker {font-size:8px;letter-spacing:.21em;margin-bottom:8px;}
+  .hero.hero-triptych h1 {font-size:clamp(46px,11vw,68px);margin-bottom:12px;line-height:.97;}
+  .hero-triptych .triptych-subtitle {max-width:300px;font-size:11px;line-height:1.45;margin-bottom:14px;}
+  .hero-triptych .triptych-button {min-height:38px;padding:9px 18px;font-size:9px;gap:13px;}
+  .hero-triptych .triptych-tagline {font-size:9px;gap:8px;margin-top:14px;letter-spacing:0;}
+  .hero-triptych .triptych-tagline span {width:22px;}
+}
+@media (max-width:360px) {
+  .hero.hero-triptych h1 {font-size:43px;}
+  .hero-triptych .triptych-tagline span {display:none;}
+}

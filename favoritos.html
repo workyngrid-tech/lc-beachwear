@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1" name="viewport"/>
+<meta content="#0b646a" name="theme-color"/>
+<meta content="Seus favoritos LC BeachWear: todos os modelos que conquistaram seu coração, reunidos em um só lugar." name="description"/>
+<title>Meus favoritos | LC BeachWear</title>
+<link href="assets/logo.jpg" rel="icon"/>
+<link href="style.css" rel="stylesheet"/>
+<link href="banner-tres-fotos.css" rel="stylesheet"/>
+<link href="carrossel-essencia.css" rel="stylesheet"/>
+<link href="icones-e-categorias.css" rel="stylesheet"/>
+<link href="checkout.css" rel="stylesheet"/>
+<script defer="" src="produtos.js"></script>
+<script defer="" src="script.js"></script>
+<script defer="" src="carrossel-essencia.js"></script>
+<script defer="" src="icones-e-categorias.js"></script>
+<link href="colecoes-layout.css" rel="stylesheet"/></head>
+<body data-page="favoritos">
+<div class="announcement">LC BEACHWEAR · SEU VERÃO, SUAS CORES, SEU MOMENTO</div>
+<header class="site-header" id="topo">
+<div class="header-inner container">
+<a aria-label="LC BeachWear — início" class="brand" href="index.html"><img alt="Logo oficial LC BeachWear" src="assets/logo.jpg"/><span>LC <small>BeachWear</small></span></a>
+<nav aria-label="Navegação principal" class="main-nav" id="mainNav"><a href="index.html">Início</a><a href="colecoes.html">Coleções</a><a href="favoritos.html">Favoritos</a><a href="index.html#sobre">Nossa essência</a></nav>
+<div aria-label="Ações da loja" class="header-actions">
+<button aria-label="Buscar produtos" class="header-icon-btn" id="headerSearch" title="Buscar produtos" type="button"><svg aria-hidden="true" class="lc-icon" fill="none" height="32" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="32" xmlns="http://www.w3.org/2000/svg"><circle cx="11" cy="11" r="7.2"></circle><path d="m16.5 16.5 5 5"></path></svg></button>
+<button aria-label="Ver meus favoritos" class="header-icon-btn with-count" id="headerFavorites" title="Favoritos" type="button"><svg aria-hidden="true" class="lc-icon" fill="none" height="32" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="32" xmlns="http://www.w3.org/2000/svg"><path d="M20.8 4.7a5.4 5.4 0 0 0-7.6 0L12 5.9l-1.2-1.2a5.4 5.4 0 0 0-7.6 7.6L12 21l8.8-8.7a5.4 5.4 0 0 0 0-7.6Z"></path></svg><span class="header-count" id="favoritesCount">0</span></button>
+<button aria-label="Abrir sacola de compras" class="header-icon-btn with-count" id="openCart" title="Sua sacola" type="button"><svg aria-hidden="true" class="lc-icon" fill="none" height="32" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="32" xmlns="http://www.w3.org/2000/svg"><path d="M5 8h14l1.1 13H3.9L5 8Z"></path><path d="M9 9V6a3 3 0 0 1 6 0v3"></path></svg><span class="header-count" id="cartCount">0</span></button>
+<button aria-controls="mainNav" aria-expanded="false" aria-label="Abrir menu" class="header-icon-btn mobile-menu" id="menuBtn" title="Menu" type="button"><svg aria-hidden="true" class="lc-icon" fill="none" height="32" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7" viewbox="0 0 24 24" width="32" xmlns="http://www.w3.org/2000/svg"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button>
+</div>
+</div>
+</header>
+<main><section aria-labelledby="favorites-title" class="collections-cover favorite-cover">
+<div class="container"><p class="eyebrow">SELEÇÃO PESSOAL</p><h1 id="favorites-title">Seus <em>favoritos.</em></h1>
+<p>Aquelas peças que fizeram seus olhos brilhar ficam guardadinhas aqui para você rever quando quiser.</p>
+<a class="text-link" href="colecoes.html">← Continuar explorando as coleções</a></div>
+</section>
+<section aria-labelledby="favorites-heading" class="catalog-section favorites-collection" id="colecao">
+<div class="container">
+<div class="catalog-header"><div><p class="eyebrow">MEUS FAVORITOS</p><h2 id="favorites-heading">Peças que você amou</h2>
+<p class="support">Seus favoritos são salvos neste navegador. Deslize os modelos para o lado.</p></div>
+<div class="catalog-controls"><button aria-label="Produtos favoritos anteriores" class="rail-arrow" id="railPrev" type="button">←</button><button aria-label="Próximos produtos favoritos" class="rail-arrow" id="railNext" type="button">→</button></div></div>
+<div class="search-row"><span aria-live="polite" id="resultsCount"></span><label class="search-label">⌕ <input aria-label="Buscar nos favoritos" autocomplete="off" id="search" placeholder="Buscar nos favoritos" type="search"/></label></div>
+<div aria-label="Carrossel horizontal de produtos favoritos" class="rail" id="productRail" tabindex="0"></div>
+<p class="rail-hint">Deslize para o lado para ver suas peças favoritas →</p>
+<a class="pill-button dark-button favorites-explore" href="colecoes.html">EXPLORAR COLEÇÕES ↗</a>
+</div>
+</section></main>
+<footer><div class="container footer-inner"><div class="footer-brand"><img alt="LC BeachWear" src="assets/logo.jpg"/><div><strong>LC BEACHWEAR</strong><p>Vista seus melhores dias.</p></div></div><div class="footer-contact"><p>Ficou com alguma dúvida? A gente te ajuda a escolher!</p><a href="https://wa.me/5511927825716" target="_blank" rel="noopener noreferrer" aria-label="Falar com a LC BeachWear pelo WhatsApp, telefone 11 92782-5716">Fale com a gente · (11) 92782-5716</a></div><a href="index.html">Voltar ao início ↑</a></div></footer>
+<div class="overlay" hidden="" id="overlay"></div>
+<section aria-hidden="true" aria-label="Detalhes do produto" aria-modal="true" class="product-modal" id="productModal" role="dialog"><button aria-label="Fechar produto" class="close-modal" id="closeProduct">×</button><div class="modal-content" id="modalContent"></div></section>
+<aside aria-hidden="true" aria-label="Sacola de compras e finalização do pedido" class="cart-drawer" id="cartDrawer">
+<div class="drawer-heading">
+<div><p class="eyebrow">SELEÇÃO LC</p><h2>Sua sacola</h2></div>
+<button aria-label="Fechar sacola" class="icon-button" id="closeCart" type="button">×</button>
+</div>
+<div class="cart-scroll">
+<div class="cart-items" id="cartItems"></div>
+<section aria-labelledby="checkout-details-title" class="checkout-details">
+<div class="checkout-section-title">
+<span class="checkout-step">01</span>
+<div><h3 id="checkout-details-title">Entrega</h3><p>Informe onde deseja receber seu pedido.</p></div>
+</div>
+<div aria-label="Escolha a entrega" class="checkout-choices" role="group">
+<label><input checked="" name="deliveryType" type="radio" value="entrega"/><span>Receber no endereço</span></label>
+<label><input name="deliveryType" type="radio" value="combinar"/><span>Combinar com a loja</span></label>
+</div>
+<div class="checkout-fields" id="addressFields">
+<label class="checkout-field checkout-full" for="customerName"><span>Nome para entrega <strong>*</strong></span><input autocomplete="name" id="customerName" maxlength="90" name="customerName" placeholder="Nome e sobrenome" required="" type="text"/></label>
+<div class="checkout-field checkout-full"><label for="deliveryCep"><span>CEP <strong>*</strong></span></label><div class="checkout-cep-row"><input autocomplete="postal-code" id="deliveryCep" inputmode="numeric" maxlength="9" name="deliveryCep" placeholder="00000-000" required="" type="text"/><button class="checkout-cep-button" id="lookupCep" type="button">Buscar CEP</button></div><p aria-live="polite" class="checkout-status" id="cepStatus" role="status">Digite seu CEP para preencher o endereço.</p></div>
+<label class="checkout-field checkout-full" for="deliveryStreet"><span>Rua / avenida <strong>*</strong></span><input autocomplete="address-line1" id="deliveryStreet" maxlength="110" name="deliveryStreet" placeholder="Logradouro" required="" type="text"/></label>
+<label class="checkout-field" for="deliveryNumber"><span>Número <strong>*</strong></span><input id="deliveryNumber" maxlength="16" name="deliveryNumber" placeholder="Número ou S/N" required="" type="text"/></label>
+<label class="checkout-field" for="deliveryComplement"><span>Complemento</span><input autocomplete="address-line2" id="deliveryComplement" maxlength="70" name="deliveryComplement" placeholder="Apto., bloco..." type="text"/></label>
+<label class="checkout-field checkout-full" for="deliveryDistrict"><span>Bairro <strong>*</strong></span><input id="deliveryDistrict" maxlength="85" name="deliveryDistrict" placeholder="Bairro" required="" type="text"/></label>
+<label class="checkout-field" for="deliveryCity"><span>Cidade <strong>*</strong></span><input autocomplete="address-level2" id="deliveryCity" maxlength="85" name="deliveryCity" placeholder="Cidade" required="" type="text"/></label>
+<label class="checkout-field" for="deliveryState"><span>Estado (UF) <strong>*</strong></span><input autocomplete="address-level1" id="deliveryState" maxlength="2" minlength="2" name="deliveryState" placeholder="SP" required="" type="text"/></label>
+<p class="checkout-hint checkout-full">Confira o endereço: o CEP não identifica número e complemento. Frete e prazo serão informados pela loja.</p>
+</div>
+<div class="checkout-section-title checkout-payment-title"><span class="checkout-step">02</span><div><h3>Forma de pagamento</h3><p>Escolha sua preferência.</p></div></div>
+<div aria-label="Forma de pagamento preferida" class="checkout-payments" role="radiogroup">
+<label><input checked="" name="paymentMethod" type="radio" value="Pix"/><span><b>Pix</b><small>Dados enviados pela loja</small></span></label>
+<label><input name="paymentMethod" type="radio" value="Cartão"/><span><b>Cartão</b><small>Disponibilidade a confirmar</small></span></label>
+<label><input name="paymentMethod" type="radio" value="A combinar"/><span><b>A combinar</b><small>Converse com a equipe</small></span></label>
+</div>
+<p class="checkout-hint">Pagamento e disponibilidade serão confirmados pela equipe. Nenhum pagamento é realizado neste site.</p>
+</section>
+</div>
+<div class="cart-bottom">
+<div class="subtotal"><span>Total dos produtos</span><strong id="cartTotal">R$ 0,00</strong></div>
+<p class="checkout-freight-note">Frete não incluído · calculado pela loja.</p>
+<button class="pill-button dark-button full" id="checkout" type="button">ENVIAR PEDIDO PELO WHATSAPP ↗</button>
+<small aria-live="assertive" id="checkoutError" role="alert"></small>
+</div>
+</aside>
+<div aria-live="polite" class="toast" id="toast" role="status"></div>
+</body>
+</html>
