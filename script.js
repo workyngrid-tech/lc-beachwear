@@ -3,7 +3,7 @@
 const WHATSAPP_LOJA = '5511927825716'; // WhatsApp oficial: +55 (11) 92782-5716
 const $ = (id) => document.getElementById(id);
 const money = (value) => Number(value).toLocaleString('pt-BR',{style:'currency',currency:'BRL'});
-const img = (file) => `assets/${file}`;
+const img = (file) => `${file}`;
 const IS_COLLECTIONS_PAGE = document.body.dataset.page === 'colecoes';
 const IS_FAVORITES_PAGE = document.body.dataset.page === 'favoritos';
 const IS_CATALOG_PAGE = IS_COLLECTIONS_PAGE || IS_FAVORITES_PAGE;

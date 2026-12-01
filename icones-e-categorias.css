@@ -21,10 +21,10 @@
 @media(max-width:600px){.features-trust{grid-template-columns:repeat(2,minmax(0,1fr));padding:17px 8px;gap:10px 4px}.feature-trust-item{padding:5px 4px;gap:7px;font-size:10px;white-space:normal;justify-content:flex-start}.feature-trust-item .lc-icon{width:25px;height:25px}.feature-trust-item:nth-child(odd){border-left:0}}
 .intro-section{padding-top:67px;padding-bottom:72px}
 .quick-categories{display:flex;gap:14px;overflow-x:auto;scrollbar-width:thin;scrollbar-color:#87c3c5 transparent;scroll-snap-type:x mandatory;padding:3px 2px 15px;margin-top:30px;text-align:center}
-.quick-categories button{position:relative;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;flex:0 0 calc((100% - 42px)/4);min-width:220px;min-height:166px;border-radius:30px;border:1px solid #e3f1ee;background:linear-gradient(137deg,rgba(8,118,128,.82),rgba(4,127,137,.78)),url('assets/agua.jpg') center/cover;color:#fff;padding:22px 12px;font:500 23px/1.1 var(--sans);scroll-snap-align:start;transition:transform .2s,filter .2s}
-.quick-categories button:nth-child(2){background-image:linear-gradient(135deg,rgba(6,132,136,.82),rgba(2,103,117,.78)),url('assets/agua.jpg')}
-.quick-categories button:nth-child(3){background-image:linear-gradient(135deg,rgba(10,141,146,.82),rgba(3,108,122,.78)),url('assets/agua.jpg')}
-.quick-categories button:nth-child(4){background-image:linear-gradient(135deg,rgba(5,116,121,.82),rgba(4,133,136,.78)),url('assets/agua.jpg')}
+.quick-categories button{position:relative;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:12px;flex:0 0 calc((100% - 42px)/4);min-width:220px;min-height:166px;border-radius:30px;border:1px solid #e3f1ee;background:linear-gradient(137deg,rgba(8,118,128,.82),rgba(4,127,137,.78)),url('agua.jpg') center/cover;color:#fff;padding:22px 12px;font:500 23px/1.1 var(--sans);scroll-snap-align:start;transition:transform .2s,filter .2s}
+.quick-categories button:nth-child(2){background-image:linear-gradient(135deg,rgba(6,132,136,.82),rgba(2,103,117,.78)),url('agua.jpg')}
+.quick-categories button:nth-child(3){background-image:linear-gradient(135deg,rgba(10,141,146,.82),rgba(3,108,122,.78)),url('agua.jpg')}
+.quick-categories button:nth-child(4){background-image:linear-gradient(135deg,rgba(5,116,121,.82),rgba(4,133,136,.78)),url('agua.jpg')}
 .quick-categories button:hover{filter:brightness(1.06);transform:translateY(-2px);background-color:#00898f}
 .quick-categories button span{display:block;color:inherit;font:600 clamp(16px,1.9vw,23px)/1.2 var(--sans);margin:0}
 .quick-categories .category-symbol,.quick-categories .lc-icon{width:56px;height:56px;stroke-width:1.35;filter:drop-shadow(0 1px 2px #03434a55)}
